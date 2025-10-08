@@ -1,0 +1,58 @@
+# Environment variables (contains sensitive information)
+.env
+.env.local
+.env.production
+.env.staging
+
+# Vendor directory (composer packages)
+vendor/
+
+# Uploaded files
+assets/uploads/*
+!assets/uploads/.gitkeep
+
+# Log files
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.temp
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache files
+cache/
+*.cache
+
+# Backup files
+*.bak
+*.backup
+
+# Node modules (if using Node.js)
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Files containing sensitive information
+*_status_report.php
+*_diagnostic.php
+quick_*_test.php
+verify_twilio_phone.php
+*_report.php
+
+# Test and debug files
+test_*.php
+debug_*.php
+simple_*.php
+diagnose_*.php
